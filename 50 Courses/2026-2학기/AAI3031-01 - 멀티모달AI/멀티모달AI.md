@@ -34,29 +34,29 @@
 
 | 항목 | 내용 |
 | --- | --- |
-| 시험일 | 2026년 12월 17일 목요일 |
-| 시작 시각 | 목요일 수업과 동일. 기존 과목 정보 기준 15:00 |
-| 답안 작성 시간 | 60분. 신분 확인·안내·문제 배부 또는 화면 표시·답안 회수 시간은 별도 |
+| 시험일 | 2026년 12월 17일 목요일 (Thursday, 17 December, 2026) |
+| 시작 시각 | 목요일 수업과 동일 (기존 과목 정보 기준 15:00) |
+| 답안 작성 시간 | 60분 (신분 확인·안내·문제 배부 또는 화면 표시·답안 회수 시간은 별도) |
 | 장소 | 국제관 Management Office, 33201호 |
-| 배점 | 총 40점 |
-| 방식 | 클로즈드북, 손글씨 답안 |
-| 문제 유형 | 참/거짓, 객관식, 한 단어 답안, 서술형 |
-| 준비물 | 신분증, 필기구 |
-| 학습 자료 | 해당 주차 PPT/PDF 슬라이드 |
+| 배점 | 총 40점 (Total marks: 40) |
+| 방식 | 클로즈드북 (Closed-book), 손글씨 답안 (hand-written) |
+| 문제 유형 | True/False, Multiple Choice Questions, One-Word Answer, Detailed Answers |
+| 준비물 | 신분증 (ID card), 필기구 (pen(s)) |
+| 학습 자료 | 해당 주차 PPT/PDF 슬라이드만 (PPT/PDF slides only) |
 
 #### 범위
 
 | 주차 | 주제 | 포함 내용 |
 | --- | --- | --- |
 | Week 8 | Video Summarization + WCE | 영상 요약과 무선 캡슐 내시경 |
-| Week 10 | Object Detection | 객체 탐지 |
+| Week 10 | Object Detection | 객체 탐지 (Vision–Language Alignment·Open-Vocabulary·SAM·평가) |
 | Week 11 | Video Understanding (Movie Summarization) | 영상 이해와 영화 요약 |
-| Week 12 | Audio and Speech | 오디오·음성 분석 |
-| Week 14 | HAR and MVS | 인간 행동·활동 인식, 다중 시점 영상 요약 |
+| Week 12 | Audio and Speech | 오디오·음성 분석 (LISTEN·SER·Fusion) |
+| Week 14 | HAR and MVS | 인간 행동·활동 인식(HAR) 및 다중 시점 영상 요약(MVS) |
 
 #### 지난 퀴즈 경향을 반영한 학습 방향
 
-교수님이 공지한 기말 문제 유형은 위 표의 네 가지이며, 아래는 지난 퀴즈 경험에 근거한 준비 방향이다.
+공식 시험 범위는 위 표에 안내된 지정 주차 PPT/PDF 슬라이드이며 출제 유형은 True/False, Multiple Choice Questions, One-Word Answer, Detailed Answers이다. 아래 세 가지는 공식 시험 범위 근거가 아니라 지난 퀴즈 경험을 참고한 복습 전략이다.
 
 - **데이터셋 비교:** 데이터의 수집 환경, 규모와 클래스, 모달리티, 주석, 평가 과제, 실제 적용 시 한계를 같은 기준으로 비교한다.
 - **수업 사례와 추가 사례:** 슬라이드에 등장한 사례를 먼저 정리하고, 같은 원리를 적용할 새로운 사례를 구분해서 생각한다.
@@ -64,17 +64,17 @@
 
 #### 주차별 학습 문서
 
-1. [6. Week 8 - Video Summarization and WCE](https://docs.google.com/document/d/1GMd6CNfXL6KN0K8PMPS2wZ1SaJ_G_1Ah/edit)
-2. [7. Week 10 - Object Detection](https://docs.google.com/document/d/124lj-nbDI8-yKXACEfpo694K08LrwwOl/edit)
-3. [8. Week 11 - Movie Summarization](https://docs.google.com/document/d/1ZMUIyD2oLOnVYwzwhnmWOtz3D5c6wkgk/edit) — 원문 확인 대기
-4. [9. Week 12 - Audio and Speech](https://docs.google.com/document/d/1lDUgLUNAnhWqZIgJjhttY97ZOQG05SPs/edit)
-5. [10. Week 14 - HAR and MVS](https://docs.google.com/document/d/1_qWLzwR_j8CsVo77IdLGl3ltVtKQdjQo/edit)
+1. [[6. Week 8 - Video Summarization and WCE]]
+2. [[7. Week 10 - Object Detection]]
+3. [[8. Week 11 - Movie Summarization]]
+4. [[9. Week 12 - Audio and Speech]]
+5. [[10. Week 14 - HAR and MVS]]
 
-각 문서는 슬라이드에 근거한 핵심 개념, 방법·데이터셋 비교, 수업 사례와 추가 응용, 계산, 유형별 연습문제와 답안으로 구성했다. 11주차는 원문 미확보로 실제 강의 내용 정리를 완료하지 못했다.
+각 문서는 슬라이드에 근거한 핵심 개념, 방법·데이터셋 비교, 수업 사례와 추가 응용, 계산 연습, 유형별 연습문제와 해설로 구성했다.
 
 #### 통합 정리
 
-[멀티모달AI - 기말고사 범위 통합 정리](https://docs.google.com/document/d/1xLHeOTXs56JTwsnSBx85aEQyp9Ev__ee/edit)
+[[멀티모달AI - 기말고사 범위 통합 정리]]
 
-통합본에서 시험 안내, 전체 개념 연결, 데이터셋 비교표, 계산 카드, 예상 연습문제와 답안을 함께 볼 수 있다. 11주차 Movie Summarization은 시험 범위에 포함되지만 원문 확보가 필요하다.
+통합 정리 문서에서 시험 안내, 5개 주차 전체 개념 연결, 통합 데이터셋 비교표, 핵심 계산·수식 카드, 기말 통합 연습문제와 정답·해설을 함께 복습할 수 있다.
 
