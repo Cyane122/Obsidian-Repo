@@ -1,0 +1,264 @@
+{
+  "main": {
+    "id": "0cdeee7c66a66529",
+    "type": "split",
+    "children": [
+      {
+        "id": "b4bab801478662e6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c47d2623e40b501a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "50 Courses/2026-2학기/DSC2021-01 - 텍스트마이닝기초/5. Topic Modeling.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "5. Topic Modeling"
+            }
+          },
+          {
+            "id": "37e4bd20653ed03d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "WEEK_09_FIRE_MONITORING_EXAM_GUIDE.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "WEEK_09_FIRE_MONITORING_EXAM_GUIDE"
+            }
+          },
+          {
+            "id": "3845343ac4c2ef4f",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "릴리즈 노트 1.15.1"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5737e76ff454aa7f",
+    "type": "split",
+    "children": [
+      {
+        "id": "9047a54f2d9a95f1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0c7bbf9fdd9f0a7a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "8a4efc766d8e1397",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "rupta",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "348ad560346d3441",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "398212e4e3691d65",
+    "type": "split",
+    "children": [
+      {
+        "id": "1d01a4e60eb8a48f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5ddcc966599e9e31",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "10 Papers/NLP/How do we measure privacy in text_ A survey of text anonymization metrics.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "백링크"
+            }
+          },
+          {
+            "id": "d9d22eeae2fa5f9a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "10 Papers/NLP/How do we measure privacy in text_ A survey of text anonymization metrics.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "나가는 링크"
+            }
+          },
+          {
+            "id": "aab33cd6a1a0385c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "e7c2f6fa823996a8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "WEEK_09_FIRE_MONITORING_EXAM_GUIDE.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "개요"
+            }
+          },
+          {
+            "id": "da4fe581502a2430",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 646.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "3845343ac4c2ef4f",
+  "lastOpenFiles": [
+    "conflict-files-obsidian-git.md",
+    "10 Papers/NLP/desktop.ini",
+    "WEEK_09_FIRE_MONITORING_EXAM_GUIDE.md",
+    "50 Courses/2026-2학기/DSC2021-01 - 텍스트마이닝기초/5. Topic Modeling.md",
+    "MULTIMODAL_AI_OPEN_BOOK_GUIDE.md",
+    "MULTIMODAL_AI_EXAM_REVIEW.md",
+    "50 Courses/2026-2학기/AAI3031-01 - 멀티모달AI/1-1. Multimodal AI Case Studies.md",
+    "50 Courses/2026-2학기/AAI3031-01 - 멀티모달AI/멀티모달AI.md",
+    "50 Courses/2026-2학기/AAI3031-01 - 멀티모달AI/1. Introduction to Multimodal AI.md",
+    "50 Courses/2026-2학기/DSC2021-01 - 텍스트마이닝기초/3. Sentiment Analysis with R.md",
+    "50 Courses/2026-2학기/DSC2021-01 - 텍스트마이닝기초/4. Text Representation.md",
+    "20 Concepts/Representations/Co-occurrence Matrix.md",
+    "20 Concepts/Representations/Continuous Bag-of-Words.md",
+    "50 Courses/2026-2학기/DSC2021-01 - 텍스트마이닝기초/2. Levels of Natural Language.md",
+    "50 Courses/2026-2학기/DSC2021-01 - 텍스트마이닝기초/1. Introduction to Text Mining.md",
+    "50 Courses/2026-2학기/AAI3031-01 - 멀티모달AI/3. Attention & Transformers as the Multimodal Backbone.md",
+    "20 Concepts/Representations/One-hot Encoding.md",
+    "50 Courses/2026-2학기/DSC2021-01 - 텍스트마이닝기초/텍스트마이닝기초.md",
+    "tmp/pdfs/lecture4/contact-10.jpg",
+    "tmp/pdfs/lecture4/contact-9.jpg",
+    "tmp/pdfs/lecture4/contact-8.jpg",
+    "tmp/pdfs/lecture4/contact-7.jpg",
+    "tmp/pdfs/lecture4/contact-6.jpg",
+    "tmp/pdfs/lecture4/contact-5.jpg",
+    "tmp/pdfs/lecture4/contact-4.jpg",
+    "tmp/pdfs/lecture4/contact-3.jpg",
+    "tmp/pdfs/lecture4/contact-2.jpg",
+    "tmp/pdfs/lecture4/contact-1.jpg",
+    "tmp/pdfs/lecture4",
+    "tmp/pdfs",
+    "DSC2021-01 - 텍스트마이닝기초/4주차.md",
+    "Word Sense Disambiguation.md",
+    "WordNet.md",
+    "DSC2021-01 - 텍스트마이닝기초/desktop.ini",
+    "tmp/desktop.ini",
+    "60 Projects/Entities/로스트아크 기상술사 딜 최적화기/desktop.ini",
+    "60 Projects/Entities/AI·NLP 학술 지식 Wiki/desktop.ini",
+    "60 Projects/Entities/아크 그리드 코어 기록장/desktop.ini",
+    "60 Projects/Entities/데이터·AI 데일리·주간 브리핑/desktop.ini",
+    "60 Projects/Entities/개인 지출 기록 자동화/desktop.ini",
+    "20 Concepts/Architectures/Linear Regression.md",
+    "20 Concepts/Architectures/Lasso Regression.md",
+    "50 Courses/2026-2학기/AAI3031-01 - 멀티모달AI/2. Deep Learning Foundations.md",
+    "_workspace/2026-09-08-001/final.md",
+    "50 Courses/2026-2학기/DSC3028-01 - 데이터사이언스캡스톤프로젝트/데이터사이언스캡스톤프로젝트.md"
+  ]
+}
